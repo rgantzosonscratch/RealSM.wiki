@@ -1,0 +1,2 @@
+# Welcome to the RealSM wiki!
+There is a lot of info to find here, from the history of the site, to how the algorithm works, to even how to become a RealSM moderator. Pages are written often, and we suggest checking some of them out. If you'd like to help out, create a pull request with some of your strengths and weaknesses, and what you believe you can contribute. There's more info in the "Careers" section of the wiki.
